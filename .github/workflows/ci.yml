@@ -1,0 +1,15 @@
+name: ci
+on:
+  pull_request:
+  merge_group:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "checking value"
+          grep -qx ok value.txt || { echo "value.txt is not ok"; exit 1; }
