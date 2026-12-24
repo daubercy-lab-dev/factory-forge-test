@@ -1,6 +1,6 @@
 # value.txt
 
-`value.txt` holds a single value that the CI workflow checks. The expected value is `ok`.
+`value.txt` exists to give the CI workflow a value to check in this test repository. The expected value is `ok`.
 
 Change it through a pull request (see [CONTRIBUTING.md](../CONTRIBUTING.md)). It needs one approving review, given after the last push, with every review thread resolved. No code owner is required.
 
