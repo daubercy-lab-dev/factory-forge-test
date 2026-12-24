@@ -1,4 +1,4 @@
 A page for the thread journey of agent-plugin#37.
 
-The first line to review.
-The second line to review.
+The delivery-workflow skill reads a thread and answers inside it.
+The reviewer who opened a thread resolves it.
