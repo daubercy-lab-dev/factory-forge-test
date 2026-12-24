@@ -1,1 +1,2 @@
-nope
+ok
+auto
