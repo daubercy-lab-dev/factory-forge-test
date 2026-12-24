@@ -11,3 +11,5 @@ The `test` job in `.github/workflows/ci.yml` checks the file:
 - Otherwise the `test` check turns red with `value.txt is not ok`.
 
 See the check itself: [ci.yml](../.github/workflows/ci.yml).
+
+The `test` check fails on any other value with: `value.txt is not ok`. The job ends with exit code 1.
