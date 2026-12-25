@@ -2,6 +2,8 @@ name: ci
 on:
   pull_request:
   merge_group:
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -10,6 +12,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          echo "checking value"
-          grep -qx ok value.txt || { echo "value.txt is not ok"; exit 1; }
+      - run: sh check.sh
