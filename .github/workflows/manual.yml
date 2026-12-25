@@ -1,0 +1,11 @@
+name: manual
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: approval-test
+    steps:
+      - run: echo published
